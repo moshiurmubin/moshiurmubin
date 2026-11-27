@@ -16,7 +16,7 @@ I build reliable, analytics-ready data pipelines, and I know how the business us
 - 🏗️ Building ETL and ELT pipelines on Azure Databricks and Microsoft Fabric
 - 📊 4+ years across cloud data pipelines, banking regulatory reporting and e-commerce analytics
 - 🛡️ Focus on data quality, dimensional modelling and trusted reporting
-- 🎓 MSc in Data Science, Aston University (Merit)
+- 🎓 MSc in Data Science, Aston University
 
 ---
 
@@ -101,7 +101,7 @@ Time-series forecasting with ARIMA and machine learning models in Python to anal
 
 ## Education, Publication and Certifications
 
-- MSc Data Science, Aston University (Merit)
+- MSc Data Science, Aston University
 - BSc Computer Science and Engineering, North South University
 - Co-author, *Cybersecurity in the Age of Cloud Computing: A Review of Threats and Mitigation Strategies*, TPM Journal, 2026
 - Google Data Analytics Professional Certificate
